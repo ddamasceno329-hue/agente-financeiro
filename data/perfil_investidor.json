@@ -1,0 +1,52 @@
+{
+  "_aviso": "Dados fictícios, criados apenas para fins educacionais.",
+  "data_referencia": "2026-12-14",
+  "cliente": {
+    "nome": "Marina Costa",
+    "idade": 32,
+    "profissao": "Analista administrativa",
+    "cidade": "Belo Horizonte - MG"
+  },
+  "financeiro": {
+    "renda_mensal": 8500.00,
+    "custo_de_vida_medio": 5200.00,
+    "perfil_investidor": "moderado",
+    "tolerancia_a_risco": "média",
+    "objetivo_principal": "Conquistar o primeiro milhão (R$ 1.000.000,00)"
+  },
+  "patrimonio": {
+    "reserva_emergencia": 31200.00,
+    "investimentos": 58000.00,
+    "previdencia_privada": 18000.00,
+    "meta_viagem": 7700.00,
+    "meta_carro": 9100.00,
+    "total": 124000.00
+  },
+  "reserva_emergencia": {
+    "meses_cobertos": 6,
+    "completa": true,
+    "concluida_em": "2026-10-20"
+  },
+  "aportes_mensais": {
+    "meta_viagem": 1100.00,
+    "meta_carro": 600.00,
+    "previdencia_privada": 500.00,
+    "investimentos": 600.00,
+    "total": 2800.00
+  },
+  "limites_orcamento_mensal": {
+    "Moradia": 1900.00,
+    "Alimentação": 1100.00,
+    "Alimentação fora de casa": 600.00,
+    "Delivery": 300.00,
+    "Transporte": 650.00,
+    "Saúde": 400.00,
+    "Lazer": 350.00,
+    "Assinaturas": 120.00,
+    "Educação": 280.00
+  },
+  "premissas_simulacao": {
+    "taxa_mensal_hipotetica": 0.008,
+    "observacao": "Taxa fictícia, usada só para simulações educacionais. Não é previsão de rentabilidade."
+  }
+}

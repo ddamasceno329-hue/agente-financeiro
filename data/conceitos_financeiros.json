@@ -1,0 +1,45 @@
+{
+  "_aviso": "Conceitos em linguagem simples, para o Atlas explicar sem inventar.",
+  "conceitos": [
+    {
+      "termo": "Reserva de emergência",
+      "explicacao": "Dinheiro guardado para imprevistos, como perda de emprego ou problema de saúde. O costume é guardar de 3 a 12 meses do custo de vida, num investimento seguro e com resgate rápido."
+    },
+    {
+      "termo": "Juros compostos",
+      "explicacao": "Juros que rendem sobre o valor inicial e também sobre os juros já ganhos. Com o tempo, o crescimento acelera. É por isso que começar cedo faz diferença."
+    },
+    {
+      "termo": "Aporte",
+      "explicacao": "Cada valor novo que você coloca num investimento ou numa meta."
+    },
+    {
+      "termo": "Liquidez",
+      "explicacao": "A rapidez para transformar um investimento em dinheiro na conta, sem perder valor."
+    },
+    {
+      "termo": "CDI",
+      "explicacao": "Taxa de referência usada por muitos investimentos de renda fixa. Ela anda bem perto da Taxa Selic."
+    },
+    {
+      "termo": "Taxa Selic",
+      "explicacao": "A taxa básica de juros do Brasil, definida pelo Banco Central."
+    },
+    {
+      "termo": "Inflação (IPCA)",
+      "explicacao": "O aumento geral dos preços. Se um investimento rende menos que a inflação, o dinheiro perde poder de compra."
+    },
+    {
+      "termo": "FGC",
+      "explicacao": "Fundo Garantidor de Créditos. Devolve até R$ 250 mil por CPF e por instituição se um banco quebrar, em produtos como CDB, LCI e LCA."
+    },
+    {
+      "termo": "Diversificação",
+      "explicacao": "Dividir o dinheiro entre tipos diferentes de investimento para não depender de um só."
+    },
+    {
+      "termo": "Perfil de investidor",
+      "explicacao": "Classificação (conservador, moderado ou arrojado) que mostra quanto risco a pessoa aceita. É definida por um questionário oficial na instituição financeira."
+    }
+  ]
+}

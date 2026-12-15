@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow" alt="Status">
-  <img src="https://img.shields.io/badge/etapa-1%20de%206-blue" alt="Etapa">
+  <img src="https://img.shields.io/badge/etapa-2%20de%206-blue" alt="Etapa">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/projeto-educacional-lightgrey" alt="Educacional">
@@ -56,7 +56,7 @@ Detalhes completos na [documentação do agente](docs/01-documentacao-agente.md)
 | Etapa | Entrega | Status |
 |:---:|---|:---:|
 | 1 | [Documentação do Agente](docs/01-documentacao-agente.md) | ✅ |
-| 2 | Base de Conhecimento | ⏳ |
+| 2 | [Base de Conhecimento](docs/02-base-conhecimento.md) | ✅ |
 | 3 | Prompts do Agente | ⏳ |
 | 4 | Aplicação Funcional | ⏳ |
 | 5 | Avaliação e Métricas | ⏳ |
@@ -66,8 +66,16 @@ Detalhes completos na [documentação do agente](docs/01-documentacao-agente.md)
 
 ```
 📦 agente-financeiro
+ ┣ 📂 data                      ← base de conhecimento (dados fictícios)
+ ┃ ┣ 📄 conceitos_financeiros.json
+ ┃ ┣ 📄 historico_atendimento.csv
+ ┃ ┣ 📄 metas.json
+ ┃ ┣ 📄 perfil_investidor.json
+ ┃ ┣ 📄 produtos_financeiros.json
+ ┃ ┗ 📄 transacoes.csv
  ┣ 📂 docs
- ┃ ┗ 📄 01-documentacao-agente.md
+ ┃ ┣ 📄 01-documentacao-agente.md
+ ┃ ┗ 📄 02-base-conhecimento.md
  ┗ 📄 README.md
 ```
 

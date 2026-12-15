@@ -1,0 +1,66 @@
+{
+  "_aviso": "Dados fictícios, criados apenas para fins educacionais.",
+  "data_referencia": "2026-12-14",
+  "metas": [
+    {
+      "id": "reserva",
+      "nome": "Reserva de emergência",
+      "tipo": "segurança",
+      "valor_alvo": 31200.00,
+      "valor_guardado": 31200.00,
+      "aporte_mensal": 0.00,
+      "prazo": "2026-10-31",
+      "prioridade": 1,
+      "status": "concluída",
+      "observacao": "6 meses do custo de vida. Concluída em 20/10/2026."
+    },
+    {
+      "id": "viagem",
+      "nome": "Viagem de férias em família",
+      "tipo": "sonho",
+      "valor_alvo": 12000.00,
+      "valor_guardado": 7700.00,
+      "aporte_mensal": 1100.00,
+      "prazo": "2027-04-30",
+      "prioridade": 2,
+      "status": "em andamento",
+      "observacao": "Passagens, hospedagem e passeios."
+    },
+    {
+      "id": "carro",
+      "nome": "Troca de carro",
+      "tipo": "sonho",
+      "valor_alvo": 40000.00,
+      "valor_guardado": 9100.00,
+      "aporte_mensal": 600.00,
+      "prazo": "2029-12-31",
+      "prioridade": 3,
+      "status": "em andamento",
+      "observacao": "Valor para dar de entrada junto com a venda do carro atual."
+    },
+    {
+      "id": "aposentadoria",
+      "nome": "Aposentadoria com previdência privada",
+      "tipo": "longo prazo",
+      "valor_alvo": 1200000.00,
+      "valor_guardado": 18000.00,
+      "aporte_mensal": 500.00,
+      "prazo": "2054-12-31",
+      "prioridade": 4,
+      "status": "em andamento",
+      "observacao": "Plano PGBL escolhido pela cliente com o banco dela. Objetivo: renda de R$ 6.000 por mês aos 60 anos."
+    },
+    {
+      "id": "primeiro_milhao",
+      "nome": "Primeiro milhão",
+      "tipo": "meta principal",
+      "valor_alvo": 1000000.00,
+      "valor_guardado": 124000.00,
+      "aporte_mensal": 2800.00,
+      "prazo": null,
+      "prioridade": 0,
+      "status": "em andamento",
+      "observacao": "Soma de todo o patrimônio (reserva, investimentos, previdência e metas). O prazo é calculado pelo Atlas."
+    }
+  ]
+}

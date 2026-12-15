@@ -1,0 +1,85 @@
+{
+  "_aviso": "Catálogo educacional de TIPOS de produto. Não indica instituições, não traz taxas do dia e não é recomendação de investimento.",
+  "produtos": [
+    {
+      "nome": "Tesouro Selic",
+      "categoria": "Renda fixa",
+      "risco": "baixo",
+      "liquidez": "diária (D+1)",
+      "garantia": "Tesouro Nacional",
+      "referencia_rentabilidade": "Taxa Selic",
+      "uso_comum": "Reserva de emergência e metas de curto prazo",
+      "imposto_de_renda": "Tabela regressiva (22,5% a 15%)"
+    },
+    {
+      "nome": "Tesouro IPCA+",
+      "categoria": "Renda fixa",
+      "risco": "baixo a médio (o preço oscila se vender antes do vencimento)",
+      "liquidez": "diária, com risco de mercado",
+      "garantia": "Tesouro Nacional",
+      "referencia_rentabilidade": "Inflação (IPCA) + taxa fixa",
+      "uso_comum": "Metas de longo prazo e aposentadoria",
+      "imposto_de_renda": "Tabela regressiva (22,5% a 15%)"
+    },
+    {
+      "nome": "CDB com liquidez diária",
+      "categoria": "Renda fixa",
+      "risco": "baixo",
+      "liquidez": "diária",
+      "garantia": "FGC (até R$ 250 mil por CPF e por instituição)",
+      "referencia_rentabilidade": "Percentual do CDI",
+      "uso_comum": "Reserva de emergência e metas de curto prazo",
+      "imposto_de_renda": "Tabela regressiva (22,5% a 15%)"
+    },
+    {
+      "nome": "LCI e LCA",
+      "categoria": "Renda fixa",
+      "risco": "baixo",
+      "liquidez": "com carência (dinheiro preso por um período)",
+      "garantia": "FGC (até R$ 250 mil por CPF e por instituição)",
+      "referencia_rentabilidade": "Percentual do CDI",
+      "uso_comum": "Metas de médio prazo com data definida",
+      "imposto_de_renda": "Isento para pessoa física"
+    },
+    {
+      "nome": "Fundo de índice (ETF)",
+      "categoria": "Renda variável",
+      "risco": "alto",
+      "liquidez": "D+2 (venda na bolsa)",
+      "garantia": "Sem garantia",
+      "referencia_rentabilidade": "Acompanha um índice (ex.: Ibovespa)",
+      "uso_comum": "Longo prazo, para quem aceita oscilações",
+      "imposto_de_renda": "15% sobre o lucro na venda"
+    },
+    {
+      "nome": "Ações",
+      "categoria": "Renda variável",
+      "risco": "alto",
+      "liquidez": "D+2 (venda na bolsa)",
+      "garantia": "Sem garantia",
+      "referencia_rentabilidade": "Valorização da empresa e dividendos",
+      "uso_comum": "Longo prazo, para quem aceita oscilações",
+      "imposto_de_renda": "15% sobre o lucro (isenção para vendas de até R$ 20 mil por mês)"
+    },
+    {
+      "nome": "PGBL",
+      "categoria": "Previdência privada",
+      "risco": "depende do fundo escolhido",
+      "liquidez": "baixa (feita para o longo prazo)",
+      "garantia": "Sem FGC; recursos separados do patrimônio da seguradora",
+      "referencia_rentabilidade": "Depende do fundo escolhido",
+      "uso_comum": "Aposentadoria, para quem faz a declaração completa do IR",
+      "imposto_de_renda": "Deduz até 12% da renda bruta tributável; IR sobre o valor total no resgate"
+    },
+    {
+      "nome": "VGBL",
+      "categoria": "Previdência privada",
+      "risco": "depende do fundo escolhido",
+      "liquidez": "baixa (feita para o longo prazo)",
+      "garantia": "Sem FGC; recursos separados do patrimônio da seguradora",
+      "referencia_rentabilidade": "Depende do fundo escolhido",
+      "uso_comum": "Aposentadoria, para quem faz a declaração simplificada do IR",
+      "imposto_de_renda": "Sem dedução; IR só sobre o rendimento no resgate"
+    }
+  ]
+}
