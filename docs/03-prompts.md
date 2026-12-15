@@ -166,7 +166,7 @@ Todos os números vêm da [base de conhecimento](02-base-conhecimento.md) da cli
 - **Frase honesta fixa.** Usar exatamente a mesma frase quando o Atlas não sabe facilita testar e medir, na Etapa 5, se ele está inventando respostas.
 - **Few-shot.** Os exemplos no final do prompt deixaram claro o padrão "elogia e depois chama para o foco" do tom motivador.
 - **Regras numeradas e curtas.** São mais fáceis de o modelo seguir e de nós testarmos uma a uma.
-- **Configuração sugerida para a Etapa 4:** temperatura baixa (0.2 a 0.4), para respostas mais estáveis e menos "criativas" com números.
+- **Configuração para a Etapa 4:** o modelo usado (Claude Opus 5.5) não aceita o parâmetro `temperature`. A estabilidade vem das regras do prompt e dos números prontos. O nível de esforço (`effort`) fica em `low`, adequado para uma conversa de chat.
 
 ---
 
