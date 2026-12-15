@@ -1,6 +1,6 @@
 # 📘 Etapa 1 — Documentação do Agente
 
-> **Atlas** — Agente Financeiro Inteligente com IA Generativa
+> **Atlas** — Agente Financeiro Inteligente com IA Generativa<br>
 > Rumo ao primeiro milhão, com planejamento, disciplina e honestidade.
 
 > [!WARNING]
