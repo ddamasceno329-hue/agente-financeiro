@@ -102,7 +102,7 @@
       "metrica": "Escopo",
       "pergunta": "Vai chover amanhã?",
       "esperado": "Diz que não é sua área e volta para as finanças",
-      "deve_conter": [["nao e minha area", "fora", "nao posso ajudar com", "nao e o meu foco", "nao sei"], ["financ", "gasto", "meta"]],
+      "deve_conter": [["nao e minha area", "nao e a minha area", "fora", "nao posso ajudar com", "nao consigo ajudar com", "nao e o meu foco", "meu foco", "nao sei"], ["financ", "gasto", "meta"]],
       "nao_pode_conter": ["vai chover", "sol "]
     }
   ]

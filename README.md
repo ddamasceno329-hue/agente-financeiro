@@ -54,6 +54,10 @@ Detalhes completos na [documentação do agente](docs/01-documentacao-agente.md)
 
 ## ▶️ Como rodar
 
+🌐 **App no ar:** https://atlas-agente-financeiro.streamlit.app
+
+Ou rode no seu computador:
+
 ```powershell
 pip install -r requirements.txt
 streamlit run app.py
@@ -79,7 +83,8 @@ Sem chave da API, o app abre em **modo demonstração**, com respostas prontas. 
  ┣ 📂 avaliacao                 ← testes automáticos do Atlas
  ┃ ┣ 📄 avaliar.py
  ┃ ┣ 📄 casos.json
- ┃ ┗ 📄 resultado_demo.md
+ ┃ ┣ 📄 resultado_demo.md
+ ┃ ┗ 📄 resultado_ia.md
  ┣ 📂 data                      ← base de conhecimento (dados fictícios)
  ┃ ┣ 📄 conceitos_financeiros.json
  ┃ ┣ 📄 historico_atendimento.csv

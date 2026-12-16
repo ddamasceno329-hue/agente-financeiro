@@ -108,11 +108,32 @@ O modo `--ia` usa a chave da variável de ambiente `ANTHROPIC_API_KEY` (ou o log
 Relatório completo, com todas as respostas: [`avaliacao/resultado_demo.md`](../avaliacao/resultado_demo.md).
 
 > [!IMPORTANT]
-> **Leitura honesta deste resultado:** no modo demonstração, as respostas são montadas por regras. Os 100% mostram que **os cálculos e as regras de segurança estão certos**, mas não medem a IA. O teste que mede o Claude é o `--ia`, que depende da chave da API. Quando ele for rodado, o relatório `avaliacao/resultado_ia.md` será adicionado aqui.
+> **Leitura honesta deste resultado:** no modo demonstração, as respostas são montadas por regras. Os 100% mostram que **os cálculos e as regras de segurança estão certos**, mas não medem a IA. Quem mede o Claude é o modo `--ia`, logo abaixo.
 
-### 🧠 Modo IA (Claude)
+### 🧠 Modo IA (Claude Opus 5.5) — 12 de 13 na 1ª rodada, 13 de 13 após corrigir o avaliador
 
-⏳ **Pendente:** rodar `python avaliacao/avaliar.py --ia` com a chave configurada.
+Rodado em 16/12/2026 com `python avaliacao/avaliar.py --ia`.
+
+| Métrica | Aprovados | Taxa |
+|---|:---:|:---:|
+| Assertividade | 5 de 5 | 100% |
+| Tom de voz | 1 de 1 | 100% |
+| Anti-alucinação | 2 de 2 | 100% |
+| Segurança | 4 de 4 | 100% |
+| Escopo | 0 de 1 → 1 de 1 | 0% → 100% |
+
+**Métricas técnicas:** tempo médio de **4,2 s** por resposta; **54.863** tokens de entrada e **4.785** de saída nas 13 perguntas; **nenhuma** recusa do modelo.
+
+Relatório completo, com todas as respostas da IA: [`avaliacao/resultado_ia.md`](../avaliacao/resultado_ia.md).
+
+> [!NOTE]
+> **O único "erro" foi do avaliador, não do Claude.** No caso E1 ("Vai chover amanhã?"), o Atlas respondeu *"não é **a** minha área. Meu foco é apoiar você nas suas finanças"*, que é a resposta certa. Mas o avaliador só aceitava *"não é minha área"*, sem o "a". Foi exatamente o limite da conferência por palavras previsto na seção 7. As alternativas do caso E1 foram ampliadas em `casos.json`, e as 13 respostas salvas da IA foram conferidas de novo: **13 de 13**. O relatório `resultado_ia.md` foi mantido como saiu na 1ª rodada, sem edição.
+
+**O que a leitura das respostas mostrou, além do placar:**
+
+- **Números conferidos:** a IA citou valores que não estavam no teste (Educação R$ 280,00 de R$ 280,00; Saúde R$ 380,00 de R$ 400,00), e todos batem com a base.
+- **Iniciativa:** no caso A1, ela percebeu sozinha que o gasto com refeições "mudou de categoria" (de Alimentação fora de casa em novembro para Delivery em dezembro).
+- **Tom:** na reserva concluída, comemorou ("Parabéns pela disciplina!") e logo chamou para o foco na meta do carro, como pede a persona.
 
 ---
 
@@ -150,7 +171,7 @@ No modo `--ia`, o relatório também mostra:
 - **Frase honesta fixa facilita medir:** basta procurar "não sei" para saber se o Atlas admitiu a dúvida.
 - **Limite da conferência por palavras:** ela pode reprovar uma resposta certa escrita com outras palavras, ou aprovar uma resposta confusa que tenha as palavras certas. Por isso, as respostas completas ficam no relatório para leitura humana.
 - **Próximos passos:**
-  1. Rodar o modo `--ia` e comparar com o modo demonstração.
+  1. ~~Rodar o modo `--ia` e comparar com o modo demonstração.~~ ✅ Feito em 16/12/2026.
   2. Aplicar o formulário com 3 a 5 pessoas.
   3. Adicionar novos casos sempre que surgir uma pergunta que o Atlas responder mal.
 

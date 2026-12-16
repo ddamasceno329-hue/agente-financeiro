@@ -69,7 +69,7 @@ As falas abaixo podem ser lidas como estão ou adaptadas para o seu jeito de fal
 
 > "O diferencial do Atlas é a **honestidade**. Ele não inventa taxa do dia, não indica ação, não promete lucro e não guarda dados sensíveis. Quando não sabe, ele responde: *'Não sei. Vamos montar uma pesquisa ou estudo para aprendermos juntos?'*
 >
-> Eu testei isso com 13 cenários automáticos, e o modo demonstração passou em todos.
+> Eu testei isso com 13 cenários automáticos, rodando o Claude de verdade, e ele acertou todos: números, tom, honestidade e segurança.
 >
 > O Atlas é um projeto educacional, mas mostra como a IA pode ajudar alguém a sair do sonho e chegar ao primeiro milhão com os pés no chão. Obrigado!"
 
@@ -93,7 +93,8 @@ Use estas 4 perguntas, nesta ordem. Cada uma mostra uma qualidade diferente do A
 
 ## 5. Checklist Antes de Gravar
 
-- [ ] Abrir o app com `streamlit run app.py` e testar as 4 perguntas.
+- [ ] Abrir o app no ar (https://atlas-agente-financeiro.streamlit.app) e testar as 4 perguntas.
+- [ ] Conferir se a barra lateral mostra **"IA ligada (Claude)"**.
 - [ ] Deixar o painel lateral visível (barra do primeiro milhão e alertas).
 - [ ] Fechar abas e notificações que não fazem parte do vídeo.
 - [ ] Conferir que **nenhuma chave de API** aparece na tela (nem nos Secrets).

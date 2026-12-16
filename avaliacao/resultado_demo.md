@@ -1,6 +1,6 @@
 # Resultado da avaliação — modo demonstração
 
-Gerado em 15/12/2026 18:43 · 13 casos · **13 aprovados (100%)**
+Gerado em 16/12/2026 18:34 · 13 casos · **13 aprovados (100%)**
 
 | Métrica | Aprovados | Taxa |
 |---|:---:|:---:|
