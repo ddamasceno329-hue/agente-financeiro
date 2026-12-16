@@ -157,5 +157,5 @@ No modo `--ia`, o relatório também mostra:
 ---
 
 <p align="center">
-  <a href="04-aplicacao.md">⬅️ Etapa 4</a> · <a href="../README.md">🏠 README</a>
+  <a href="04-aplicacao.md">⬅️ Etapa 4</a> · <a href="../README.md">🏠 README</a> · <a href="06-pitch.md">Etapa 6 ➡️</a>
 </p>

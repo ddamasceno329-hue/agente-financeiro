@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-em%20desenvolvimento-yellow" alt="Status">
-  <img src="https://img.shields.io/badge/etapa-5%20de%206-blue" alt="Etapa">
+  <img src="https://img.shields.io/badge/etapa-6%20de%206-brightgreen" alt="Etapa">
   <img src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Claude%20API-Anthropic-D97757?logo=anthropic&logoColor=white" alt="Claude API">
@@ -70,7 +70,7 @@ Sem chave da API, o app abre em **modo demonstração**, com respostas prontas. 
 | 3 | [Prompts do Agente](docs/03-prompts.md) | ✅ |
 | 4 | [Aplicação Funcional](docs/04-aplicacao.md) | ✅ |
 | 5 | [Avaliação e Métricas](docs/05-metricas.md) | ✅ |
-| 6 | Pitch | ⏳ |
+| 6 | [Pitch](docs/06-pitch.md) | ✅ |
 
 ## 📁 Estrutura do repositório
 
@@ -92,7 +92,8 @@ Sem chave da API, o app abre em **modo demonstração**, com respostas prontas. 
  ┃ ┣ 📄 02-base-conhecimento.md
  ┃ ┣ 📄 03-prompts.md
  ┃ ┣ 📄 04-aplicacao.md
- ┃ ┗ 📄 05-metricas.md
+ ┃ ┣ 📄 05-metricas.md
+ ┃ ┗ 📄 06-pitch.md
  ┣ 📂 src                       ← código do Atlas
  ┃ ┣ 📄 base.py                 ← lê os dados e faz as contas
  ┃ ┣ 📄 demo.py                 ← modo demonstração
